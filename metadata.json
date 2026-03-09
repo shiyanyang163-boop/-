@@ -1,0 +1,5 @@
+{
+  "name": "Local Health Journal",
+  "description": "A privacy-first, local health journal app to track diet, sleep, and weight with an AI-powered camera.",
+  "requestFramePermissions": ["camera"]
+}
